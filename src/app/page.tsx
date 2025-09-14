@@ -1,103 +1,76 @@
-import Image from "next/image";
+import Image from 'next/image';
 
-export default function Home() {
+const HomePage = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+    <div>
+      {/* Hero Section */}
+      <div className="relative h-96 rounded-lg overflow-hidden mb-8">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
+          src="/8dd9cc_b34201b611b0439b998d121241aea18b~mv2.jpg" // A nice-looking construction image
+          alt="Stavební práce"
+          layout="fill"
+          objectFit="cover"
+          className="opacity-50"
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+        <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+          <h1 className="text-5xl font-bold text-white font-serif">...pevná půda pro Váš projekt.</h1>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </div>
+
+      {/* About Us Section */}
+      <section className="mb-12">
+        <h2 className="text-4xl font-bold text-accent mb-4 font-serif">O nás</h2>
+        <p className="text-lg leading-relaxed">
+          Jsme rodinná firma zaměřená na stavební práce v oblasti Severních Čech. Jsme tým zkušených profesionálů, kteří řeší vše od menších zakázek až po projekty většího rozsahu. Poháněni naším závazkem k dokonalosti jdeme ještě dál, abychom zajistili, že klienti budou s naší prací naprosto spokojeni. Zavolejte nám ještě dnes a domluvte si konzultaci.
+        </p>
+      </section>
+
+      {/* Services Section */}
+      <section>
+        <h2 className="text-4xl font-bold text-accent mb-8 text-center font-serif">Naše Služby</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="bg-gray-800 p-6 rounded-lg">
+            <h3 className="text-2xl font-bold mb-2 font-serif">Sádrokartonářské práce</h3>
+            <ul className="list-disc list-inside">
+              <li>podhledy</li>
+              <li>stěny, předstěny</li>
+              <li>kastlíky</li>
+              <li>půdní vestavby</li>
+            </ul>
+          </div>
+          <div className="bg-gray-800 p-6 rounded-lg">
+            <h3 className="text-2xl font-bold mb-2 font-serif">Obkladačské práce</h3>
+            <ul className="list-disc list-inside">
+              <li>malé i velké formáty</li>
+              <li>sprchové kouty na míru</li>
+              <li>jolly edge</li>
+              <li>řežeme i na vodní pile</li>
+            </ul>
+          </div>
+          <div className="bg-gray-800 p-6 rounded-lg">
+            <h3 className="text-2xl font-bold mb-2 font-serif">Betonářské práce</h3>
+            <ul className="list-disc list-inside">
+              <li>základové desky</li>
+              <li>podkladní betony</li>
+              <li>pohledové betony</li>
+              <li>opěrné zdi</li>
+              <li>betonové ploty a zídky</li>
+            </ul>
+          </div>
+          <div className="bg-gray-800 p-6 rounded-lg">
+            <h3 className="text-2xl font-bold mb-2 font-serif">Stavební práce</h3>
+            <ul className="list-disc list-inside">
+              <li>úpravy povrchů vnitřní</li>
+              <li>úpravy povrchů vnější</li>
+              <li>podlahy</li>
+              <li>kompletní rekonstrukce</li>
+              <li>výstavba</li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </div>
   );
-}
+};
+
+export default HomePage;
