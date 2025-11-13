@@ -1,10 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  experimental: {
-    css: {
-      lightningcss: false,
-    },
+  // Configure image domains if needed
+  images: {
+    domains: ['localhost'],
   },
 };
 
